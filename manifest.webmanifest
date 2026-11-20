@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Japanese Notebook Dojo",
+  "short_name": "Dojo",
+  "description": "Learn Japanese with a paper notebook: kana, the core 100 words, sentence frames, particles and shadowing. Works offline.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./#today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e9eef9",
+  "theme_color": "#1d2c66",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Today's session", "short_name": "Today", "url": "./#today", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Kana drill", "short_name": "Kana", "url": "./#kana", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Review words", "short_name": "Words", "url": "./#words", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Listen and shadow", "short_name": "Listen", "url": "./#listen", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "screenshots/today-phone.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Today's four-step session" },
+    { "src": "screenshots/kana-phone.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Kana chart with your drill record" },
+    { "src": "screenshots/today-wide.png", "sizes": "2560x1600", "type": "image/png", "form_factor": "wide", "label": "Today on a laptop" }
+  ]
+}
