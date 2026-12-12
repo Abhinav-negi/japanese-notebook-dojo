@@ -2,6 +2,8 @@
 
 An installable, offline-first Progressive Web App for learning Japanese alongside a paper notebook.
 
+**Open it:** https://abhinav-negi.github.io/japanese-notebook-dojo/
+
 ![Today on a laptop](screenshots/today-wide.png)
 
 ## What's inside
